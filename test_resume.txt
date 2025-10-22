@@ -1,0 +1,32 @@
+JOHN DOE
+Software Engineer
+
+Email: john.doe@email.com
+Phone: (555) 123-4567
+Location: San Francisco, CA
+
+SUMMARY
+Experienced software engineer with 5+ years of experience in full-stack development, specializing in Python, JavaScript, and cloud technologies.
+
+EXPERIENCE
+Senior Software Engineer | Tech Corp | 2022-2024
+- Developed scalable web applications using Python and React
+- Led a team of 4 developers on microservices architecture
+- Improved system performance by 40%
+
+Software Engineer | StartupXYZ | 2020-2022
+- Built REST APIs using FastAPI and Django
+- Implemented automated testing and CI/CD pipelines
+- Worked with AWS services for deployment
+
+Junior Developer | CodeCompany | 2019-2020
+- Developed front-end applications using React and Vue.js
+- Collaborated on agile development teams
+- Maintained legacy systems
+
+EDUCATION
+Bachelor of Science in Computer Science | University of California | 2019
+Master of Science in Software Engineering | Stanford University | 2021
+
+SKILLS
+Python, JavaScript, TypeScript, React, FastAPI, Django, AWS, Docker, Kubernetes, PostgreSQL, MongoDB
